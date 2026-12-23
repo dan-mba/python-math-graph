@@ -1,4 +1,4 @@
-fastapi==0.167.0
+fastapi==0.168.3
 anycorn==0.20.1
 jinja2==3.1.6
 bokeh==3.10.2
